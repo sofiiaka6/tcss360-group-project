@@ -1,0 +1,20 @@
+NOTE: SC is short for Screen Capture. Each team member must do the following (unless otherwise specified):
+
+create a local repository (SC)
+add a couple files to the repo (SC)
+create another branch and add a file to that branch (SC)
+merge the contents of that branch into master/main branch (SC)
+create an account on GitHub
+create an empty repo on GitHub with a readme.md (this will allow you to clone the repo to your local machine) (SC)
+clone contents of the repository to your local machine (SC)
+NOTE: You may have to go through an authentication process for this to work
+You will need to make sure you have set your user name and email address on your local machine
+https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-SetupLinks to an external site.
+add a file to the repo on GitHub then pull that file to your local machine (SC)
+add a file to your local repo (the one cloned from GitHub) and push that to GitHub (SC)
+NOTE that only one team member needs to do the following: invite your team members to one of your repos on GitHub (SC)
+have them clone the repo to their local machine (SC)
+have them create their own branch in that repo on their local machine then push the new branch up to GitHub (SC)
+have each team member add a file to the master/main branch from their local machine and push that up to GitHub (SC)
+practice push/pull with GitHub repo to make sure everyone stays in synch with the files on GitHub (SC as necessary to show this)
+Required Operations
